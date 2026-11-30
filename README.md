@@ -170,7 +170,7 @@ UDYAM Registration: UDYAM-TN-27-0023934
 Learn | Build | Innovate | Inspire
 
 
-![ESP32 Wi-Fi Ultrasonic Distance Monitoring](ESP32_WiFi_Ultrasonic_Distance_Monitoring.png)
+![ESP32 WiFi Ultrasonic Distance Monitoring](ESP32_WiFi_Ultrasonic_Distance.png)
 ---
 
 ⭐ If you find this project useful, consider starring this repository!
